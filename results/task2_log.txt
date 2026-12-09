@@ -1,0 +1,19 @@
+
+=== Task 2 ===
+
+2(a) Intercept-resend, p_eve = 1
+QBER: total 0.251, basis + 0.250, basis x 0.252
+Eve: knows 0.499 of key bits exactly, guesses 0.750 correctly
+
+2(b) CNOT attack, p_eve = 1
+QBER: total 0.252, basis + 0.000, basis x 0.500
+Eve: knows 0.497 of key bits exactly, guesses 0.746 correctly
+
+2(c) States after CNOT
+input -> state after CNOT |Alice Eve>
+|0>|0> -> +1.000|00>                 Bob correct 1.00, Eve correct 1.00
+|1>|0> -> +1.000|11>                 Bob correct 1.00, Eve correct 1.00
+|+>|0> -> +0.707|00> +0.707|11>      Bob correct 0.50, Eve correct 0.50
+|->|0> -> +0.707|00> -0.707|11>      Bob correct 0.50, Eve correct 0.50
+
+Results folder: /Users/viktoriabalackaa/Desktop/навчання /6 курс/1 семестр/кванти/Lab 3/results

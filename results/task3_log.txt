@@ -1,0 +1,20 @@
+
+=== Task 3 ===
+
+3(a) Noisy channel, variant parameters
+q_noise = 0.02, p_eve = 0.4, N = 701
+QBER = 0.1081, theory 0.1080
+Eve guesses 0.601 of key bits, theory 0.600
+sessions aborted (QBER > 11%): 444 of 1000
+
+3(b) QBER and Eve information vs p_eve
+p_eve    QBER QBER th  aborted    Eve Eve th
+  0.0  0.0101  0.0100    0.000  0.502  0.500
+  0.2  0.0599  0.0590    0.060  0.549  0.550
+  0.4  0.1082  0.1080    0.478  0.602  0.600
+  0.6  0.1581  0.1570    0.850  0.648  0.650
+  0.8  0.2066  0.2060    0.984  0.701  0.700
+  1.0  0.2538  0.2550    1.000  0.751  0.750
+theory: QBER = 11% at p_eve = 0.408
+
+Results folder: /Users/viktoriabalackaa/Desktop/навчання /6 курс/1 семестр/кванти/Lab 3/results

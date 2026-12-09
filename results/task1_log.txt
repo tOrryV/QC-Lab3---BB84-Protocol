@@ -1,0 +1,30 @@
+
+=== Task 1 ===
+
+1(a) BB84 without Eve
+N = 1000 qubits: sifted 520 bits, test 104 bits, QBER = 0.000, final key 416 bits
+
+1(b) 12-qubit example of variant 1
+ i bit A basis A state basis B bit B match
+ 1     1       +   |1>       +     1   yes
+ 2     0       x   |+>       +     0    no
+ 3     1       x   |->       x     1   yes
+ 4     1       +   |1>       +     1   yes
+ 5     0       x   |+>       +     0    no
+ 6     0       +   |0>       x     0    no
+ 7     1       +   |1>       +     1   yes
+ 8     0       x   |+>       +     0    no
+ 9     1       +   |1>       x     0    no
+10     1       x   |->       x     1   yes
+11     0       +   |0>       +     0   yes
+12     1       x   |->       +     1    no
+sifted key: Alice 111110, Bob 111110
+test bits 3, 4: QBER = 0/2
+final key: 1110
+
+1(c) Qubits for a 256-bit key
+sifted bits needed: 320 (64 for the test, 256 for the key)
+N_min = 701, theory P(key >= 256) = 0.990
+experiment: 985 of 1000 sessions with key >= 256 bits (P = 0.985 +- 0.004)
+
+Results folder: /Users/viktoriabalackaa/Desktop/навчання /6 курс/1 семестр/кванти/Lab 3/results
